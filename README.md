@@ -1,6 +1,6 @@
 # Uziel Pikali
 
-BI and operational reporting, with an interest in procurement, inventory, production and finance. The sample projects below cover day-to-day reporting and purchase-order updates.
+I'm interested in BI and reporting for procurement, inventory, production, and finance.
 
 ## Portfolio
 
